@@ -4,6 +4,6 @@
 API Reference
 *************
 
-.. automodapi:: gdctb_mosaic
-.. automodapi:: gdctb_mosaic.calibration.calibration
-.. automodapi:: gdctb_mosaic.io.file_tools
+.. automodapi:: gdc_mosaic
+.. automodapi:: gdc_mosaic.calibration.calibration
+.. automodapi:: gdc_mosaic.io.file_tools

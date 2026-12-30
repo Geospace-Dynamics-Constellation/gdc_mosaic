@@ -1,4 +1,4 @@
-from gdctb_mosaic.io.file_tools import read_file
+from gdc_mosaic.io.file_tools import read_file
 
 
 def test_read_file():

@@ -1,7 +1,7 @@
 Documentation
 -------------
 
-This is the documentation for gdctb mosaic.
+This is the documentation for gdc mosaic.
 
 .. toctree::
    :maxdepth: 2

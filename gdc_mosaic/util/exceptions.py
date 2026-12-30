@@ -22,9 +22,9 @@ __all__ = [
 
 class mosaicWarning(Warning):
     """
-    The base warning class from which all GDCTB MOSAIC warnings should inherit.
+    The base warning class from which all GDC MOSAIC warnings should inherit.
 
-    Any warning inheriting from this class is handled by the GDCTB MOSAIC
+    Any warning inheriting from this class is handled by the GDC MOSAIC
     logger. This warning should not be issued in normal code. Use
     "mosaicUserWarning" instead or a specific sub-class.
     """
@@ -32,7 +32,7 @@ class mosaicWarning(Warning):
 
 class mosaicUserWarning(UserWarning, mosaicWarning):
     """
-    The primary warning class for GDCTB MOSAIC.
+    The primary warning class for GDC MOSAIC.
 
     Use this if you do not need a specific type of warning.
     """

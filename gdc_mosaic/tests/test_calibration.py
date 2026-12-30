@@ -1,6 +1,6 @@
 import pytest
 
-import gdctb_mosaic.calibration as calib
+import gdc_mosaic.calibration as calib
 
 
 def test_calibrate_file():
